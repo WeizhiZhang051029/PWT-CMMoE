@@ -1,7 +1,7 @@
 seed: 1
 data:
-  npz_path: data/spectra.npz
-  labels_path: data/labels.csv
+  npz_path: ""
+  labels_path: ""
   exclude_experiment_types:
   - stability
   use_zscore: false
@@ -13,8 +13,6 @@ data:
   split:
     method: random
     val_fraction: 0.2
-    # The paper uses a 6:2:2 split. The release materializes only the 6:2
-    # training/validation partitions; the remaining 20% is kept unused.
     train_fraction: 0.75
 features:
   num_dips: 6
