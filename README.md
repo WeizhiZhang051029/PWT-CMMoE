@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/PWT-Data%20Augmentation-green">
   <img src="https://img.shields.io/badge/CMMoE-Joint%20Spectral%20Demodulation-purple">
   <img src="https://img.shields.io/badge/Application-Temperature%20%26%20Salinity-blue">
-  <img src="https://img.shields.io/badge/Python-3.10-3776AB">
+  <img src="https://img.shields.io/badge/Python-3.12-3776AB">
   <img src="https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C">
 </p>
 
@@ -90,7 +90,7 @@ Joint temperature and salinity demodulation
 Create a new Conda environment and install a PyTorch build compatible with your CUDA environment:
 
 ```bash
-conda create -n pwt_cmmoe python=3.10
+conda create -n pwt_cmmoe python=3.12
 conda activate pwt_cmmoe
 # Install the PyTorch build matching your CUDA toolkit and GPU driver.
 pip install -r requirements.txt
