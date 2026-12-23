@@ -1,4 +1,4 @@
-# 🌊 PWT-CMMoE: A Mamba Mixture-of-Experts with Data Augmentation for Spectral Demodulation under Data Scarcity
+# 🌊 PWT-CMMoE: Mixture-of-Experts with Spectral Augmentation for Fiber-Optic Salinity and Temperature Sensing under Data Scarcity
 
 <p align="center">
   <b>Physics-Guided Data Augmentation · Mamba-MoE · Full-Spectrum Demodulation</b>
@@ -24,7 +24,7 @@
 
 ## 📌 Overview
 
-The official implementation of **PWT-CMMoE: A Mamba Mixture-of-Experts with Data Augmentation for Spectral Demodulation under Data Scarcity**.
+The official implementation of **PWT-CMMoE: Mixture-of-Experts with Spectral Augmentation for Fiber-Optic Salinity and Temperature Sensing under Data Scarcity**.
 
 <p align="center">
   <img src="images/framework_overview.jpg" width="100%">
@@ -50,8 +50,8 @@ The experimental platform consists of a supercontinuum light source (SLS), the p
 
 ## 🔥 Highlights
 
-* PWT-CMMoE framework is proposed for data-scarce multi-parameter demodulation.
-* PWT combines physics-constrained WGAN-GP and PCST for reliable spectrum augmentation.
+* PWT-CMMoE enables fiber-optic salinity and temperature sensing with scarce data.
+* PWT integrates physics-guided WGAN-GP and PCST for spectral data augmentation.
 * CMMoE combines sparse heterogeneous experts with bidirectional Mamba modeling.
 * Achieves state-of-the-art performance on the real-world spectral dataset.
 * Demonstrates robustness and cross-dataset transferability across different sensors.
@@ -212,7 +212,7 @@ If you find this repository useful in your research or project, please consider 
 
 ```bibtex
 @article{zhang2026pwtcmmoe,
-  title   = {PWT-CMMoE: A Mamba Mixture-of-Experts with Data Augmentation for Spectral Demodulation under Data Scarcity},
+  title   = {PWT-CMMoE: Mixture-of-Experts with Spectral Augmentation for Fiber-Optic Salinity and Temperature Sensing under Data Scarcity},
   author  = {Zhang, Weizhi and Li, Yiteng and Liu, Yanze and Xie, Yuhan and Zhao, Jian and Zhang, Yanan and Zhao, Yong},
   year    = {2026}
 }
